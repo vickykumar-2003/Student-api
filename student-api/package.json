@@ -1,0 +1,26 @@
+{
+  "name": "student-api",
+  "version": "1.0.0",
+  "description": "A simple Student Management REST API built with Node.js and Express.js (no database, MVC architecture)",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "rest-api",
+    "student-management",
+    "mvc"
+  ],
+  "author": "Vicky Kumar",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}
